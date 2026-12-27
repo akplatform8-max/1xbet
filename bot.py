@@ -44,7 +44,6 @@ def save_config(data: dict) -> None:
 def build_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup([
         [InlineKeyboardButton("Sign up", web_app=WebAppInfo(url=REF_URL))],
-        [InlineKeyboardButton("Play Now", web_app=WebAppInfo(url=REF_URL))],
     ])
 
 
